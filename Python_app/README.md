@@ -1,3 +1,9 @@
+Name: Papa Essuah Amissah
+Cohort: D
+Brief chosen: Grade checker
+
+run main.py using python main.py
+
 App link: http://localhost:8000/
 
 Test table:
